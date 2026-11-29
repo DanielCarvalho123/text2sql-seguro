@@ -1,3 +1,16 @@
+# Tema 9 – Assistente de dados com text-to-SQL seguro
+
+**Disciplina:** Projeto Integrador  
+**Professor:** Alessandro Silva Ferreira  
+
+## Integrantes e Cursos
+- Breno da Silva Oliveira – RA 2410387 (`EAD_PROINT_100.DD-GTI-PI-10-74.2026.74`)
+- Daniel da Silva Carvalho – RA 2410556 (`EAD_PROINT_100.DD-GTI-PI-10-74.2026.74`)
+- Davila Muniz de Sousa Leal – RA 2409809 (`EAD_PROINT_100.DD-ADS-PI-10-74.2026.74`)
+- Fernando do Nascimento Fagionato – RA 2411478 (`EAD_PROINT_100.DD-GTI-PI-10-74.2026.74`)
+
+---
+
 # 📊 Assistente de Dados com Text-to-SQL Seguro
 
 Projeto da disciplina **Projetos de IA na Programação** – Tema 9.
